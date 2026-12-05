@@ -13,8 +13,8 @@
     <a href="https://github.com/yii2-framework/app-base/actions/workflows/build.yml">
         <img src="https://img.shields.io/github/actions/workflow/status/yii2-framework/app-base/build.yml?style=for-the-badge&logo=github&label=Build" alt="Build">
     </a>
-    <a href="https://codecov.io/gh/yii2-framework/app-base">
-        <img src="https://img.shields.io/codecov/c/github/yii2-framework/app-base.svg?style=for-the-badge&logo=codecov&logoColor=white&label=Codecov" alt="Codecov">
+    <a href="https://codecov.io/github/yii2-framework/app-base" target="_blank">
+        <img src="https://img.shields.io/codecov/c/github/yii2-framework/app-base.svg?style=for-the-badge&logo=codecov&logoColor=white&label=Coverage" alt="Coverage">
     </a>
     <a href="https://github.com/yii2-framework/app-base/actions/workflows/static.yml">
         <img src="https://img.shields.io/github/actions/workflow/status/yii2-framework/app-base/static.yml?style=for-the-badge&logo=github&label=PHPStan" alt="PHPStan">
@@ -26,8 +26,8 @@ authentication, RBAC configuration, migrations, mail templates, semantic PHP vie
 entry points.
 
 <picture>
-    <source media="(max-width: 767px)" srcset="./docs/svgs/features-mobile.svg">
-    <img src="./docs/svgs/features.svg" alt="Feature overview" style="width: 100%;">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yii2-framework/app-base/main/docs/svgs/features-mobile.svg">
+    <img src="https://raw.githubusercontent.com/yii2-framework/app-base/main/docs/svgs/features.svg" alt="Feature overview" style="width: 100%;">
 </picture>
 
 ## How it works
@@ -41,7 +41,8 @@ The scaffold distinguishes between two modes used by this provider:
 - `replace`: updates an unmodified file and skips a file changed by the consumer.
 - `preserve`: creates a missing file but never overwrites an existing one.
 
-See the [scaffold workflow](docs/scaffold.md) for update and ownership commands.
+See the [scaffold workflow](https://github.com/yii2-framework/app-base/blob/main/docs/scaffold.md) for update and
+ownership commands.
 
 ## Requirements
 
@@ -144,22 +145,27 @@ yii                           Console entry point
 ```
 
 The bundled views generate semantic HTML through UI Awesome packages. The provider intentionally does not impose a CSS
-framework, JavaScript runtime, or asset build pipeline. See [presentation customization](docs/frontend-overlays.md) for
+framework, JavaScript runtime, or asset build pipeline. See
+[presentation customization](https://github.com/yii2-framework/app-base/blob/main/docs/frontend-overlays.md) for
 styling, view ownership, and alternate renderer options.
-
-## Documentation
-
-- [Installation guide](docs/installation.md)
-- [Configuration reference](docs/configuration.md)
-- [Scaffold workflow](docs/scaffold.md)
-- [Presentation customization](docs/frontend-overlays.md)
-- [Dependency policy](docs/dependencies.md)
-- [Testing and quality](docs/testing.md)
 
 ## Security before deployment
 
 The default administrator credentials, SQLite database, and file-based mail transport are development conveniences.
-Complete the [production checklist](docs/configuration.md#production-checklist) before exposing a generated application.
+Complete the
+[production checklist](https://github.com/yii2-framework/app-base/blob/main/docs/configuration.md#production-checklist)
+before exposing a generated application.
+
+## Documentation
+
+Practical guides for installing, configuring, updating and testing an application generated from this scaffold.
+
+- 📚 [Installation guide](https://github.com/yii2-framework/app-base/blob/main/docs/installation.md)
+- ⚙️ [Configuration reference](https://github.com/yii2-framework/app-base/blob/main/docs/configuration.md)
+- 🧱 [Scaffold workflow](https://github.com/yii2-framework/app-base/blob/main/docs/scaffold.md)
+- 🎨 [Presentation customization](https://github.com/yii2-framework/app-base/blob/main/docs/frontend-overlays.md)
+- 📦 [Dependency policy](https://github.com/yii2-framework/app-base/blob/main/docs/dependencies.md)
+- 🧪 [Testing and quality](https://github.com/yii2-framework/app-base/blob/main/docs/testing.md)
 
 ## AI assistance
 
@@ -168,15 +174,35 @@ of a page by appending `index.md` to its URL. The
 [AI agents guide](https://yii2-framework.github.io/docs/project/ai-agents/) covers skill installation, client setup and
 verification.
 
-🧭 [`yii2-framework` skill](https://yii2-framework.github.io/docs/guide/skills/yii2-framework/): Yii 22.0 application
-conventions.
+- 🤖 [`yii2-framework-app-base` skill](https://github.com/yii2-framework/app-base/blob/main/docs/agents.md): adopting
+  and updating the scaffold, copied-file ownership, and adapting its authentication and presentation layers.
+- 🧭 [`yii2-framework` skill](https://yii2-framework.github.io/docs/guide/skills/yii2-framework/): Yii 22.0 application
+  conventions.
 
 The hosted documentation covers Yii 22.0. If it does not match the installed revision or is unavailable, use the
-[repository guides](#documentation), the source PHPDoc and the [changelog](CHANGELOG.md).
+[repository guides](#documentation), the [skill source](skills/yii2-framework-app-base/SKILL.md), the source PHPDoc and
+the [changelog](CHANGELOG.md).
+
+## Package information
+
+[![PHP](https://img.shields.io/badge/%3E%3D8.3-777BB4.svg?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/releases/8.3/en.php)
+[![Yii 22.0.x](https://img.shields.io/badge/22.0.x-0073AA.svg?style=for-the-badge&logo=yii&logoColor=white)](https://github.com/yiisoft/yii2/tree/22.0)
+
+## Project status
+
+[![PHPStan Level Max](https://img.shields.io/badge/PHPStan-Level%20Max-4F5D95.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yii2-framework/app-base/actions/workflows/static.yml)
+[![Quality](https://img.shields.io/github/actions/workflow/status/yii2-framework/app-base/quality.yml?style=for-the-badge&label=Quality&logo=github)](https://github.com/yii2-framework/app-base/actions/workflows/quality.yml)
+
+## Security
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/yii2-framework/app-base/badge?style=for-the-badge)](https://scorecard.dev/viewer/?uri=github.com/yii2-framework/app-base)
+[![Zizmor](https://img.shields.io/github/actions/workflow/status/yii2-framework/app-base/security.yml?style=for-the-badge&label=Zizmor&logo=github)](https://github.com/yii2-framework/app-base/actions/workflows/security.yml)
 
 ## Built with AI
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757.svg?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/claude-code)
 [![Built with Codex](https://img.shields.io/badge/Built%20with-Codex-10A37F.svg?style=for-the-badge&logo=openaigym&logoColor=white)](https://openai.com/codex)
+[![Reviewed by CodeRabbit](https://img.shields.io/badge/Reviewed%20by-CodeRabbit-FF570A.svg?style=for-the-badge&logo=coderabbit&logoColor=white)](https://www.coderabbit.ai)
 
 ## License
 

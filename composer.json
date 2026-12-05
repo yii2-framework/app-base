@@ -80,6 +80,9 @@
             "generateCookieValidationKey": [
                 "config/params.php"
             ]
+        },
+        "skills": {
+            "source": "skills"
         }
     },
     "config": {
